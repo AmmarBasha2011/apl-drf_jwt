@@ -1,0 +1,20 @@
+{
+  "name": "drf_jwt",
+  "package": "drf-jwt",
+  "version": "1.0.0",
+  "title": "مكتبة drf_jwt — مكتبة rest_framework_jwt للغة APL للغة APL",
+  "description": "مكتبة rest_framework_jwt للغة APL. كلمات عربية للغة APL تلف حزمة rest_framework_jwt.",
+  "entry": "drf_jwt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "drf-jwt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "drf_jwt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-drf_jwt"
+}
