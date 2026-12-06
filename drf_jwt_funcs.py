@@ -11,8 +11,6 @@ import re
 DRF_JWT_FUNCS = {
     "ريست_فراميورك_جوت_بلاكليست_ابس_بلاكليستيد_توكين_إعداد": "rest_framework_jwt.blacklist.apps.BlacklistedTokenConfig",
     "ريست_فراميورك_جوت_بلاكليست_ابس_بلاكليستيد_توكين_إعداد_ريدي": "rest_framework_jwt.blacklist.apps.BlacklistedTokenConfig.ready",
-    "ريست_فراميورك_جوت_بلاكليست_ميجراتيونس_0002_أضف_توكين_يد_أضف_توكين_يد_قيم": "rest_framework_jwt.blacklist.migrations.0002_add_token_id.add_token_id_values",
-    "ريست_فراميورك_جوت_بلاكليست_ميجراتيونس_0002_أضف_توكين_يد_ميجراتيون": "rest_framework_jwt.blacklist.migrations.0002_add_token_id.Migration",
     "ريست_فراميورك_جوت_بيرميسيونس_هل_سوبير_وسير": "rest_framework_jwt.permissions.IsSuperUser",
     "ريست_فراميورك_جوت_بيرميسيونس_هل_سوبير_وسير_يملك_بيرميسيون": "rest_framework_jwt.permissions.IsSuperUser.has_permission",
 }
