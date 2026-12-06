@@ -1,0 +1,16 @@
+{
+ "lib": "drf_jwt",
+ "published_words": 7,
+ "published_funcs": 6,
+ "published_consts": 1,
+ "dropped_syntax": 2,
+ "dropped_paths": [
+  "rest_framework_jwt.blacklist.migrations.0002_add_token_id.add_token_id_values",
+  "rest_framework_jwt.blacklist.migrations.0002_add_token_id.Migration"
+ ],
+ "reason": "path is not a valid Python expression (a module segment starting with a digit, or a path the parser rejects), so the word can never run",
+ "after_words": 5,
+ "after_funcs": 4,
+ "after_consts": 1,
+ "operation": "surgical drop, generated file edited in place, nothing else changed"
+}
